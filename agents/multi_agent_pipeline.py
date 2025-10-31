@@ -141,8 +141,8 @@ async def run_pipeline(input_file: str, output_dir: str = None):
 
 def main():
     """Main entry point for the pipeline"""
-    # Default input file
-    default_input = DATA_DIR / "ADHA_Customer_Complaints_Sample_v1.xlsx"
+    # Default input file (updated to ADHA_Complaints.xlsx)
+    default_input = Path("/Users/ronak/Documents/Coding Projects/ADHA/Customer_complaint_agent/Data/ADHA_Complaints.xlsx")
 
     # Check if custom input provided via command line
     if len(sys.argv) > 1:
